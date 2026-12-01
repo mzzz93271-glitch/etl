@@ -55,7 +55,7 @@ def draw_chart():
     plt.xlabel('Дата')
     plt.ylabel('Цена (руб.)')
     plt.grid(True, linestyle='--', alpha=0.7) # Сетка
-    plt.legend() # Показываем легенду (какая линия что значит)
+    plt.legend() # Показываем легенду 
     
     # Наклоняем даты на оси X, чтобы они не наезжали друг на друга
     plt.xticks(rotation=45)
@@ -86,7 +86,7 @@ if __name__ == "__main__":
 #     if not valutes:
 #         return
 
-#     # ПОДКЛЮЧЕНИЕ НАПРЯМУЮ (БЕЗ .ENV) 
+#     
 #     try:
 #         conn = psycopg2.connect(
      
